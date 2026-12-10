@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zeromine — Support</title>
+<style>
+body{margin:0;background:#000;color:#F4F4EF;font:16px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 80px}
+h1{color:#C8FF2E;font-size:28px} h2{color:#C8FF2E;font-size:18px;margin-top:28px}
+a{color:#C8FF2E} nav{display:flex;gap:8px;margin-bottom:24px}
+button{background:#000;color:#C8FF2E;border:2px solid #C8FF2E;padding:6px 14px;font:inherit;cursor:pointer}
+button.on{background:#C8FF2E;color:#000}
+</style></head><body><main>
+<nav><button id="b-en" class="on">EN</button><button id="b-ru">RU</button></nav>
+<section lang="en"><h1>Zeromine — Support</h1>
+<p>Questions, bugs or ideas? Write to <a href="mailto:zeromine.app@gmail.com">zeromine.app@gmail.com</a>.</p>
+<h2>Restore purchases</h2><p>Settings → Restore Purchases brings back the “coins ×2” upgrade. Coin packs are consumables and are not restored.</p>
+<h2>Delete your data</h2><p>Settings → Delete All Data. Everything is stored only on your device.</p>
+<p><a href="../privacy/">Privacy Policy</a></p></section>
+<section lang="ru"><h1>Zeromine — Поддержка</h1>
+<p>Вопросы, ошибки или идеи пишите на <a href="mailto:zeromine.app@gmail.com">zeromine.app@gmail.com</a>.</p>
+<h2>Восстановление покупок</h2><p>Настройки → «Восстановить покупки» возвращает «монеты ×2». Пакеты монет расходуемые и не восстанавливаются.</p>
+<h2>Удаление данных</h2><p>Настройки → «Удалить все данные». Всё хранится только на вашем устройстве.</p>
+<p><a href="../privacy/">Политика конфиденциальности</a></p></section>
+</main>
+<script>
+function set(l){document.querySelectorAll('section').forEach(s=>s.style.display=s.lang===l?'block':'none');
+document.documentElement.lang=l;document.getElementById('b-en').className=l==='en'?'on':'';document.getElementById('b-ru').className=l==='ru'?'on':'';}
+document.getElementById('b-en').onclick=()=>set('en');document.getElementById('b-ru').onclick=()=>set('ru');
+set((navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en');
+</script></body></html>
